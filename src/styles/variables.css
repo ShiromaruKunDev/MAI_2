@@ -1,0 +1,17 @@
+:root {
+  --background: 237 237 237;
+  --foreground: 19 20 31;
+  --surface: 255 255 255;
+  --surface-strong: 247 247 250;
+  --border-soft: 214 210 230;
+  --muted: 91 88 105;
+}
+
+.dark {
+  --background: 12 13 24;
+  --foreground: 244 244 248;
+  --surface: 22 24 41;
+  --surface-strong: 31 33 54;
+  --border-soft: 74 70 100;
+  --muted: 188 184 204;
+}
